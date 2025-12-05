@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru" data-time="morning" data-mood="calm">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — Атмосфера</title>
+  <meta name="description" content="Галерея работ студии Атмосфера">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">Атмосфера</a>
+      <nav class="header__nav">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="gallery.html" class="active">Галерея</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <div class="header__controls">
+        <div class="dropdown">
+          <button class="header__control-btn time-control-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/></svg>
+            <span class="control-label">Утро</span>
+          </button>
+          <div class="dropdown__menu">
+            <label class="dropdown__checkbox"><input type="checkbox" id="auto-time" checked> Авто</label>
+            <div class="dropdown__divider"></div>
+            <button class="dropdown__item" data-time="morning">🌅 Утро</button>
+            <button class="dropdown__item" data-time="day">☀️ День</button>
+            <button class="dropdown__item" data-time="evening">🌆 Вечер</button>
+            <button class="dropdown__item" data-time="night">🌙 Ночь</button>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="header__control-btn mood-control-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/></svg>
+            <span class="control-label">Спокойствие</span>
+          </button>
+          <div class="dropdown__menu">
+            <button class="dropdown__item active" data-mood="calm">✨ Спокойствие</button>
+            <button class="dropdown__item" data-mood="energetic">⚡ Энергия</button>
+            <button class="dropdown__item" data-mood="mysterious">👁️ Загадка</button>
+          </div>
+        </div>
+      </div>
+      <button class="header__burger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О нас</a>
+      <a href="gallery.html" class="active">Галерея</a>
+      <a href="contact.html">Контакты</a>
+    </div>
+  </header>
+
+  <section class="gallery-hero section">
+    <div class="container">
+      <span class="gallery-hero__badge">Галерея</span>
+      <h1 class="gallery-hero__title">Наши <span class="text-gradient">работы</span></h1>
+      <p class="gallery-hero__subtitle">Коллекция вдохновляющих изображений</p>
+      
+      <div class="gallery-filters">
+        <button class="gallery-filters__btn active" data-category="all">Все</button>
+        <button class="gallery-filters__btn" data-category="art">Искусство</button>
+        <button class="gallery-filters__btn" data-category="design">Дизайн</button>
+        <button class="gallery-filters__btn" data-category="photo">Фотография</button>
+        <button class="gallery-filters__btn" data-category="nature">Природа</button>
+      </div>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item scroll-animate" data-category="art">
+          <div class="gallery-item__image"><img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600&q=80" alt="Абстракция"></div>
+          <div class="gallery-item__overlay"><div class="gallery-item__info"><p class="gallery-item__title">Абстракция</p><p class="gallery-item__category">Искусство</p></div></div>
+        </div>
+        <div class="gallery-item scroll-animate" data-category="design">
+          <div class="gallery-item__image"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Архитектура"></div>
+          <div class="gallery-item__overlay"><div class="gallery-item__info"><p class="gallery-item__title">Архитектура</p><p class="gallery-item__category">Дизайн</p></div></div>
+        </div>
+        <div class="gallery-item scroll-animate" data-category="photo">
+          <div class="gallery-item__image"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600&q=80" alt="Природа"></div>
+          <div class="gallery-item__overlay"><div class="gallery-item__info"><p class="gallery-item__title">Цветы</p><p class="gallery-item__category">Фотография</p></div></div>
+        </div>
+        <div class="gallery-item scroll-animate" data-category="photo">
+          <div class="gallery-item__image"><img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=600&q=80" alt="Город"></div>
+          <div class="gallery-item__overlay"><div class="gallery-item__info"><p class="gallery-item__title">Город</p><p class="gallery-item__category">Фотография</p></div></div>
+        </div>
+        <div class="gallery-item scroll-animate" data-category="nature">
+          <div class="gallery-item__image"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80" alt="Океан"></div>
+          <div class="gallery-item__overlay"><div class="gallery-item__info"><p class="gallery-item__title">Океан</p><p class="gallery-item__category">Природа</p></div></div>
+        </div>
+        <div class="gallery-item scroll-animate" data-category="nature">
+          <div class="gallery-item__image"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" alt="Горы"></div>
+          <div class="gallery-item__overlay"><div class="gallery-item__info"><p class="gallery-item__title">Горы</p><p class="gallery-item__category">Природа</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-overlay modal-overlay--gallery">
+    <div class="modal">
+      <button class="modal__close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <div class="modal__image"><img src="" alt=""></div>
+      <div class="modal__content"><h3 class="modal__title"></h3><p class="modal__category"></p></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container"><div class="footer__bottom"><p class="footer__copyright">© 2024 Атмосфера</p></div></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

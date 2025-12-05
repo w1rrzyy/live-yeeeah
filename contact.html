@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru" data-time="morning" data-mood="calm">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Атмосфера</title>
+  <meta name="description" content="Свяжитесь с нами">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">Атмосфера</a>
+      <nav class="header__nav">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html" class="active">Контакты</a>
+      </nav>
+      <div class="header__controls">
+        <div class="dropdown">
+          <button class="header__control-btn time-control-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/></svg>
+            <span class="control-label">Утро</span>
+          </button>
+          <div class="dropdown__menu">
+            <label class="dropdown__checkbox"><input type="checkbox" id="auto-time" checked> Авто</label>
+            <div class="dropdown__divider"></div>
+            <button class="dropdown__item" data-time="morning">🌅 Утро</button>
+            <button class="dropdown__item" data-time="day">☀️ День</button>
+            <button class="dropdown__item" data-time="evening">🌆 Вечер</button>
+            <button class="dropdown__item" data-time="night">🌙 Ночь</button>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="header__control-btn mood-control-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/></svg>
+            <span class="control-label">Спокойствие</span>
+          </button>
+          <div class="dropdown__menu">
+            <button class="dropdown__item active" data-mood="calm">✨ Спокойствие</button>
+            <button class="dropdown__item" data-mood="energetic">⚡ Энергия</button>
+            <button class="dropdown__item" data-mood="mysterious">👁️ Загадка</button>
+          </div>
+        </div>
+      </div>
+      <button class="header__burger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О нас</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contact.html" class="active">Контакты</a>
+    </div>
+  </header>
+
+  <section class="contact-hero section">
+    <div class="container">
+      <span class="contact-hero__badge">Контакты</span>
+      <h1 class="contact-hero__title">Свяжитесь с <span class="text-gradient">нами</span></h1>
+      <p class="contact-hero__subtitle">Мы всегда рады новым проектам и идеям. Напишите нам!</p>
+      
+      <div class="contact-grid">
+        <div class="contact-info">
+          <a href="mailto:hello@atmosphere.ru" class="contact-card scroll-animate">
+            <div class="contact-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><p class="contact-card__label">Email</p><p class="contact-card__value">hello@atmosphere.ru</p></div>
+          </a>
+          <a href="tel:+79001234567" class="contact-card scroll-animate">
+            <div class="contact-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><p class="contact-card__label">Телефон</p><p class="contact-card__value">+7 (900) 123-45-67</p></div>
+          </a>
+          <div class="contact-card scroll-animate">
+            <div class="contact-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><p class="contact-card__label">Адрес</p><p class="contact-card__value">Москва, Россия</p></div>
+          </div>
+          <div class="contact-map"><div class="contact-map__placeholder"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><p>Карта</p></div></div>
+        </div>
+        
+        <div class="contact-form glass-card scroll-animate">
+          <h2 class="contact-form__title">Напишите нам</h2>
+          <form>
+            <div class="form-group">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Сообщение</label>
+              <textarea id="message" name="message" placeholder="Расскажите о вашем проекте..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Отправить
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-overlay modal-overlay--success">
+    <div class="modal modal--success">
+      <button class="modal__close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <div class="modal__content">
+        <svg class="modal__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <h3 class="modal__title">Спасибо!</h3>
+        <p class="modal__text">Ваше сообщение успешно отправлено. Мы свяжемся с вами в ближайшее время!</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container"><div class="footer__bottom"><p class="footer__copyright">© 2024 Атмосфера</p></div></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

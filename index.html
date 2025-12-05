@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ru" data-time="morning" data-mood="calm">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Атмосфера — Живой сайт</title>
+  <meta name="description" content="Живой сайт, который меняется в течение суток и реагирует на ваше настроение. Уникальный опыт взаимодействия.">
+  <meta name="keywords" content="живой сайт, адаптивный дизайн, время суток, настроение, интерактивный">
+  <meta name="author" content="Атмосфера">
+  
+  <meta property="og:title" content="Атмосфера — Живой сайт">
+  <meta property="og:description" content="Живой сайт, который меняется в течение суток и реагирует на ваше настроение">
+  <meta property="og:type" content="website">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">Атмосфера</a>
+      
+      <nav class="header__nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      
+      <div class="header__controls">
+        <!-- Время суток -->
+        <div class="dropdown">
+          <button class="header__control-btn time-control-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="control-label">Утро</span>
+          </button>
+          <div class="dropdown__menu">
+            <label class="dropdown__checkbox">
+              <input type="checkbox" id="auto-time" checked>
+              Авто по времени
+            </label>
+            <div class="dropdown__divider"></div>
+            <button class="dropdown__item" data-time="morning">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/><circle cx="12" cy="12" r="4"/></svg>
+              Утро
+            </button>
+            <button class="dropdown__item" data-time="day">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+              День
+            </button>
+            <button class="dropdown__item" data-time="evening">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              Вечер
+            </button>
+            <button class="dropdown__item" data-time="night">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              Ночь
+            </button>
+          </div>
+        </div>
+        
+        <!-- Настроение -->
+        <div class="dropdown">
+          <button class="header__control-btn mood-control-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/>
+              <path d="M5 19l1 3 3-1-1-3-3 1z"/>
+              <path d="M19 5l1 3 3-1-1-3-3 1z"/>
+            </svg>
+            <span class="control-label">Спокойствие</span>
+          </button>
+          <div class="dropdown__menu">
+            <button class="dropdown__item active" data-mood="calm">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/></svg>
+              Спокойствие
+            </button>
+            <button class="dropdown__item" data-mood="energetic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Энергия
+            </button>
+            <button class="dropdown__item" data-mood="mysterious">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              Загадка
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Burger Menu -->
+      <button class="header__burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <a href="index.html" class="active">Главная</a>
+      <a href="about.html">О нас</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contact.html">Контакты</a>
+      
+      <div class="mobile-menu__section">
+        <p class="mobile-menu__label">Время суток</p>
+        <div class="mobile-menu__buttons">
+          <button class="mobile-menu__btn active" data-time="morning">🌅 Утро</button>
+          <button class="mobile-menu__btn" data-time="day">☀️ День</button>
+          <button class="mobile-menu__btn" data-time="evening">🌆 Вечер</button>
+          <button class="mobile-menu__btn" data-time="night">🌙 Ночь</button>
+        </div>
+      </div>
+      
+      <div class="mobile-menu__section">
+        <p class="mobile-menu__label">Настроение</p>
+        <div class="mobile-menu__buttons">
+          <button class="mobile-menu__btn active" data-mood="calm">✨ Спокойствие</button>
+          <button class="mobile-menu__btn" data-mood="energetic">⚡ Энергия</button>
+          <button class="mobile-menu__btn" data-mood="mysterious">👁️ Загадка</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img class="hero__bg-image" data-time="morning" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1920&q=80" alt="Утро">
+      <img class="hero__bg-image" data-time="day" src="https://images.unsplash.com/photo-1601297183305-6df142704ea2?w=1920&q=80" alt="День" style="opacity: 0">
+      <img class="hero__bg-image" data-time="evening" src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=1920&q=80" alt="Вечер" style="opacity: 0">
+      <img class="hero__bg-image" data-time="night" src="https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=1920&q=80" alt="Ночь" style="opacity: 0">
+    </div>
+    
+    <div class="hero__particles">
+      <div class="hero__particle hero__particle--1"></div>
+      <div class="hero__particle hero__particle--2"></div>
+      <div class="hero__particle hero__particle--3"></div>
+    </div>
+    
+    <div class="container">
+      <div class="hero__content">
+        <span class="hero__badge">✨ Живой сайт</span>
+        <h1 class="hero__title">
+          <span class="text-gradient hero__greeting">Доброе утро</span>
+          <br>Добро пожаловать
+        </h1>
+        <p class="hero__subtitle">
+          <span class="hero__subtitle-text">Начните день с вдохновения и новых идей</span>
+        </p>
+        <div class="hero__buttons">
+          <a href="about.html" class="btn-primary">
+            Узнать больше
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="gallery.html" class="btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Галерея
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features section">
+    <div class="container">
+      <div class="features__header scroll-animate">
+        <h2 class="features__title">
+          Особенности <span class="text-gradient">живого</span> сайта
+        </h2>
+        <p class="features__subtitle">
+          Сайт, который не просто показывает контент, а взаимодействует с вами
+        </p>
+      </div>
+      
+      <div class="features__grid">
+        <div class="feature-card scroll-animate">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="feature-card__title">Живёт во времени</h3>
+          <p class="feature-card__text">Сайт меняется в течение суток — утром свежесть, днём яркость, вечером тепло, ночью магия.</p>
+        </div>
+        
+        <div class="feature-card scroll-animate">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <h3 class="feature-card__title">Чувствует настроение</h3>
+          <p class="feature-card__text">Выберите атмосферу: спокойствие, энергия или загадочность — и сайт преобразится.</p>
+        </div>
+        
+        <div class="feature-card scroll-animate">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="feature-card__title">Адаптивный дизайн</h3>
+          <p class="feature-card__text">Идеально выглядит на любом устройстве — от смартфона до широкоформатного монитора.</p>
+        </div>
+        
+        <div class="feature-card scroll-animate">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/><path d="M5 19l1 3 3-1-1-3-3 1z"/><path d="M19 5l1 3 3-1-1-3-3 1z"/></svg>
+          </div>
+          <h3 class="feature-card__title">Плавные анимации</h3>
+          <p class="feature-card__text">Каждый элемент оживает с изящными переходами и микровзаимодействиями.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABS SECTION -->
+  <section class="tabs-section section">
+    <div class="container">
+      <div class="tabs-section__header scroll-animate">
+        <h2 class="tabs-section__title">
+          Время <span class="text-gradient">суток</span>
+        </h2>
+        <p class="tabs-section__subtitle">
+          Каждое время дня имеет свою уникальную атмосферу
+        </p>
+      </div>
+      
+      <div class="tabs">
+        <div class="tabs__buttons">
+          <button class="tabs__btn active" data-tab="morning">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"/><circle cx="12" cy="12" r="4"/></svg>
+            <span>Утро</span>
+          </button>
+          <button class="tabs__btn" data-tab="day">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <span>День</span>
+          </button>
+          <button class="tabs__btn" data-tab="evening">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            <span>Вечер</span>
+          </button>
+          <button class="tabs__btn" data-tab="night">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span>Ночь</span>
+          </button>
+        </div>
+        
+        <div class="tabs__content">
+          <div class="tabs__panel active" data-tab="morning">
+            <div>
+              <h3 class="tabs__panel-title">Утро</h3>
+              <p class="tabs__panel-text">Лёгкие цвета, свежесть, ощущение начала нового дня. Мягкие тени и тёплые оттенки создают атмосферу пробуждения.</p>
+              <div class="tabs__colors">
+                <div class="tabs__color" style="background: #FFF8E7"></div>
+                <div class="tabs__color" style="background: #FFE4C4"></div>
+                <div class="tabs__color" style="background: #FFA07A"></div>
+              </div>
+            </div>
+            <div class="tabs__visual">
+              <div class="tabs__circle" style="background: linear-gradient(135deg, #FFF8E7, #FFA07A); box-shadow: 0 20px 60px rgba(255, 160, 122, 0.4)">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"/><circle cx="12" cy="12" r="4"/></svg>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tabs__panel" data-tab="day">
+            <div>
+              <h3 class="tabs__panel-title">День</h3>
+              <p class="tabs__panel-text">Яркость и энергия! Насыщенные цвета, активные элементы и динамичный контент для продуктивного времени.</p>
+              <div class="tabs__colors">
+                <div class="tabs__color" style="background: #E0F7FA"></div>
+                <div class="tabs__color" style="background: #80DEEA"></div>
+                <div class="tabs__color" style="background: #26C6DA"></div>
+              </div>
+            </div>
+            <div class="tabs__visual">
+              <div class="tabs__circle" style="background: linear-gradient(135deg, #E0F7FA, #26C6DA); box-shadow: 0 20px 60px rgba(38, 198, 218, 0.4)">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tabs__panel" data-tab="evening">
+            <div>
+              <h3 class="tabs__panel-title">Вечер</h3>
+              <p class="tabs__panel-text">Тёплые оттенки заката, мягкий контраст и спокойное настроение. Время расслабиться и насладиться моментом.</p>
+              <div class="tabs__colors">
+                <div class="tabs__color" style="background: #2D1B12"></div>
+                <div class="tabs__color" style="background: #8B4513"></div>
+                <div class="tabs__color" style="background: #CD853F"></div>
+              </div>
+            </div>
+            <div class="tabs__visual">
+              <div class="tabs__circle" style="background: linear-gradient(135deg, #2D1B12, #CD853F); box-shadow: 0 20px 60px rgba(205, 133, 63, 0.4)">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tabs__panel" data-tab="night">
+            <div>
+              <h3 class="tabs__panel-title">Ночь</h3>
+              <p class="tabs__panel-text">Тёмные фоны с неоновыми акцентами. Загадочная атмосфера с лёгким свечением элементов и глубокими тенями.</p>
+              <div class="tabs__colors">
+                <div class="tabs__color" style="background: #0D1421"></div>
+                <div class="tabs__color" style="background: #6B5B95"></div>
+                <div class="tabs__color" style="background: #00CED1"></div>
+              </div>
+            </div>
+            <div class="tabs__visual">
+              <div class="tabs__circle" style="background: linear-gradient(135deg, #0D1421, #00CED1); box-shadow: 0 20px 60px rgba(0, 206, 209, 0.4)">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3 class="footer__brand">Атмосфера</h3>
+          <p class="footer__description">Живой сайт, который меняется вместе с вами — следуя за временем и настроением.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer__title">Навигация</h4>
+          <div class="footer__links">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О нас</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contact.html">Контакты</a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer__title">Контакты</h4>
+          <div class="footer__contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:hello@atmosphere.ru">hello@atmosphere.ru</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+79001234567">+7 (900) 123-45-67</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Москва, Россия</span>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer__title">Время работы</h4>
+          <p class="footer__hours">
+            Пн — Пт: 9:00 — 18:00<br>
+            Сб: 10:00 — 16:00<br>
+            Вс: выходной
+          </p>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2024 Атмосфера. Все права защищены.</p>
+        <p class="footer__made">
+          Сделано с 
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          для вас
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

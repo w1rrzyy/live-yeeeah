@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru" data-time="morning" data-mood="calm">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Атмосфера</title>
+  <meta name="description" content="Узнайте больше о команде Атмосфера и наших ценностях">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">Атмосфера</a>
+      <nav class="header__nav">
+        <a href="index.html">Главная</a>
+        <a href="about.html" class="active">О нас</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <div class="header__controls">
+        <div class="dropdown">
+          <button class="header__control-btn time-control-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <span class="control-label">Утро</span>
+          </button>
+          <div class="dropdown__menu">
+            <label class="dropdown__checkbox"><input type="checkbox" id="auto-time" checked> Авто</label>
+            <div class="dropdown__divider"></div>
+            <button class="dropdown__item" data-time="morning">🌅 Утро</button>
+            <button class="dropdown__item" data-time="day">☀️ День</button>
+            <button class="dropdown__item" data-time="evening">🌆 Вечер</button>
+            <button class="dropdown__item" data-time="night">🌙 Ночь</button>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="header__control-btn mood-control-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/></svg>
+            <span class="control-label">Спокойствие</span>
+          </button>
+          <div class="dropdown__menu">
+            <button class="dropdown__item active" data-mood="calm">✨ Спокойствие</button>
+            <button class="dropdown__item" data-mood="energetic">⚡ Энергия</button>
+            <button class="dropdown__item" data-mood="mysterious">👁️ Загадка</button>
+          </div>
+        </div>
+      </div>
+      <button class="header__burger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html">Главная</a>
+      <a href="about.html" class="active">О нас</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contact.html">Контакты</a>
+    </div>
+  </header>
+
+  <section class="about-hero section">
+    <div class="container">
+      <div class="about-hero__grid">
+        <div class="scroll-animate">
+          <span class="about-hero__badge">О нас</span>
+          <h1 class="about-hero__title">Создаём <span class="text-gradient">живые</span> впечатления</h1>
+          <p class="about-hero__text">Мы — команда дизайнеров и разработчиков, которые верят в то, что веб-сайты должны быть не просто информационными страницами, а живыми, дышащими пространствами.</p>
+          <p class="about-hero__text">Наша миссия — создавать уникальные цифровые опыты, которые меняются вместе со временем, настроением и потребностями пользователей.</p>
+        </div>
+        <div class="about-hero__image scroll-animate">
+          <div class="about-hero__img">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80" alt="Команда">
+          </div>
+          <div class="about-hero__float">
+            <p class="about-hero__float-value">10+</p>
+            <p class="about-hero__float-label">Талантов в команде</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats section">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-card scroll-animate"><p class="stat-card__value">5+</p><p class="stat-card__label">Лет опыта</p></div>
+        <div class="stat-card scroll-animate"><p class="stat-card__value">100+</p><p class="stat-card__label">Проектов</p></div>
+        <div class="stat-card scroll-animate"><p class="stat-card__value">50+</p><p class="stat-card__label">Клиентов</p></div>
+        <div class="stat-card scroll-animate"><p class="stat-card__value">24/7</p><p class="stat-card__label">Поддержка</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values section">
+    <div class="container">
+      <div class="values__header scroll-animate">
+        <h2 class="values__title">Наши <span class="text-gradient">ценности</span></h2>
+        <p class="values__subtitle">Принципы, которые определяют нашу работу</p>
+      </div>
+      <div class="values__grid">
+        <div class="value-card scroll-animate">
+          <div class="value-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+          <div><h3 class="value-card__title">Инновации</h3><p class="value-card__text">Мы постоянно исследуем новые технологии и подходы для создания уникальных решений.</p></div>
+        </div>
+        <div class="value-card scroll-animate">
+          <div class="value-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+          <div><h3 class="value-card__title">Страсть</h3><p class="value-card__text">Каждый проект для нас — это возможность создать что-то особенное.</p></div>
+        </div>
+        <div class="value-card scroll-animate">
+          <div class="value-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><h3 class="value-card__title">Командная работа</h3><p class="value-card__text">Мы верим в силу коллаборации и всегда работаем в тесном контакте с клиентами.</p></div>
+        </div>
+        <div class="value-card scroll-animate">
+          <div class="value-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></div>
+          <div><h3 class="value-card__title">Качество</h3><p class="value-card__text">Мы не идём на компромиссы когда дело касается качества и внимания к деталям.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2024 Атмосфера. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
